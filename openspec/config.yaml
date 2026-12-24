@@ -27,3 +27,4 @@ rules:
     - Break tasks into focused, independently-testable chunks
     - Each task should target a specific file or small set of related files
     - Include verification step (re-run sonar analysis or specific check)
+skillsScope: project
